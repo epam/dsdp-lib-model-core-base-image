@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**model-core** is a Java 21 / Spring Boot 4.1.x library that contains common domain model classes
+**model-core** is a Java 25 / Spring Boot 4.1.x library that contains common domain model classes
 (DTOs, utilities) needed by registry microservices. It is a reusable Maven dependency providing
 shared data structures for serialization/deserialization, geometry utilities, search utilities,
 and XML adapters.
@@ -63,7 +63,7 @@ Minimum coverage threshold: **80%** (enforced by jacoco-maven-plugin)
 
 ### Language & Tooling
 
-- **Java 21** — use modern features (records for value objects, sealed classes where appropriate,
+- **Java 25** — use modern features (records for value objects, sealed classes where appropriate,
   text blocks for multi-line strings).
 - **Spring Boot 4.1.x** — dependency management only (no Spring Bean context).
 - **No Database** — pure domain model library; use Jackson, Jakarta validation, Guava utilities.
